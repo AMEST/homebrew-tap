@@ -1,8 +1,8 @@
 class MongoTui < Formula
   desc "Terminal UI client for MongoDB"
   homepage "https://github.com/AMEST/mongo-tui"
-  url "https://github.com/AMEST/mongo-tui/archive/refs/tags/v0.10.0.tar.gz"
-  sha256 "58cfa4e8dde173c5fdba6c8987542dde8cbef252c29d416db3c38c2dc16280dc"
+  url "https://github.com/AMEST/mongo-tui/archive/refs/tags/v0.11.1.tar.gz"
+  sha256 "975c7866f1be5a1c96cd579b8786607bcc013f51dc0707a96db45203a60c7169"
   license "MIT"
 
   livecheck do
